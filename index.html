@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aniket Ratnakar</title>
+<meta name="description" content="Aniket Ratnakar, embedded software engineer working on privacy-preserving machine learning on personal devices.">
+<meta property="og:title" content="Aniket Ratnakar">
+<meta property="og:description" content="Embedded software engineer working on privacy-preserving machine learning on personal devices.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/400-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-semi-condensed@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-semi-condensed@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-semi-condensed@5/700.css">
+<style>
+  :root {
+    --paper: #f3f5f4;
+    --ink: #16232c;
+    --muted: #4e5c66;
+    --rule: #c9d3d6;
+    --layer: #e4eaec;
+    --trust: #2d6a4e;
+    --trust-tint: #dceae2;
+    --body: "Barlow", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --display: "Barlow Semi Condensed", "Barlow", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #121c22;
+      --ink: #e2e8eb;
+      --muted: #a2b0b8;
+      --rule: #2b3b45;
+      --layer: #1a272f;
+      --trust: #6db893;
+      --trust-tint: #173328;
+    }
+  }
+
+  html { font-size: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 1.125rem;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+
+  a { color: inherit; text-decoration: underline; text-decoration-color: var(--trust); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+  a:hover { color: var(--trust); }
+  a:focus-visible { outline: 3px solid var(--trust); outline-offset: 3px; border-radius: 2px; }
+
+  /* Intro */
+  .intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    gap: 3.5rem;
+    align-items: start;
+    padding: 5rem 0 4rem;
+  }
+  h1 {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: clamp(2.6rem, 6vw, 3.75rem);
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.4rem;
+  }
+  .role {
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: 1.3125rem;
+    color: var(--muted);
+    margin: 0 0 1.5rem;
+  }
+  .lede { max-width: 34em; margin: 0 0 1.75rem; }
+  .links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.75rem 1.75rem; }
+  .links a { font-weight: 600; }
+
+  /* The stack */
+  .stack { margin: 0; }
+  .stack-title {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 1.3125rem;
+    margin: 0 0 0.85rem;
+  }
+  .stack ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .layer {
+    display: grid;
+    grid-template-columns: 9.25rem minmax(0, 1fr);
+    gap: 1rem;
+    padding: 0.7rem 0.95rem;
+    background: var(--layer);
+    border-left: 4px solid var(--rule);
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+  .layer-name { font-family: var(--display); font-weight: 600; }
+  .layer-work span { display: block; }
+  .layer-work span + span { margin-top: 0.2rem; }
+  .layer.trusted { background: var(--trust-tint); border-left-color: var(--trust); }
+  .boundary {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--trust);
+    padding: 0.15rem 0;
+  }
+  .boundary::before, .boundary::after { content: ""; flex: 1; border-top: 2px dashed var(--trust); }
+  .stack figcaption { margin-top: 0.9rem; font-size: 1rem; color: var(--muted); max-width: 32em; }
+
+  /* Sections */
+  main section { border-top: 1px solid var(--rule); padding: 2.75rem 0 1.5rem; }
+  .col { max-width: 44rem; }
+  h2 {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 1.5rem;
+    line-height: 1.2;
+    margin: 0 0 1.1rem;
+  }
+  p { margin: 0 0 1.1rem; }
+  .entry { margin: 0 0 1.75rem; }
+  .entry h3 { font-size: 1.125rem; font-weight: 600; margin: 0 0 0.3rem; line-height: 1.35; }
+  .entry h3 span { display: block; font-weight: 400; color: var(--muted); }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  .plain li { margin: 0 0 0.9rem; }
+  cite { font-style: italic; }
+  .note { color: var(--muted); }
+  sup { font-size: 0.7em; line-height: 0; }
+
+  footer { border-top: 1px solid var(--rule); padding: 1.75rem 0 3rem; font-size: 0.875rem; color: var(--muted); }
+
+  @media (max-width: 880px) {
+    .intro { grid-template-columns: 1fr; gap: 2.75rem; padding: 3rem 0 2.75rem; }
+  }
+  @media (max-width: 520px) {
+    body { font-size: 1.0625rem; }
+    .wrap { padding: 0 1.15rem; }
+    .layer { grid-template-columns: 1fr; gap: 0.3rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="intro">
+    <div>
+      <h1>Aniket Ratnakar</h1>
+      <p class="role">Embedded software engineer</p>
+      <p class="lede">I've spent more than a decade building software close to the hardware, most recently at Cruise, Qualcomm and General Motors: camera pipelines, accelerator orchestration, vehicle messaging and secure virtualization. I like following a piece of data through every layer of a system. Now I'm working on how personal devices can learn together without their owners giving up their privacy.</p>
+      <ul class="links">
+        <li><a href="resume.pdf">Résumé (PDF)</a></li>
+        <li><a href="https://github.com/aniketratnakar">GitHub</a></li>
+        <!-- Add when ready:
+        <li><a href="mailto:you@example.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/your-profile">LinkedIn</a></li>
+        -->
+      </ul>
+    </div>
+
+    <figure class="stack" aria-labelledby="stack-title">
+      <p class="stack-title" id="stack-title">From the app down to the silicon</p>
+      <ol>
+        <li class="layer">
+          <span class="layer-name">Applications</span>
+          <span class="layer-work"><span>GM: driver-monitoring perception</span></span>
+        </li>
+        <li class="layer">
+          <span class="layer-name">Kernel, HALs and IPC</span>
+          <span class="layer-work"><span>Qualcomm: FastRPC HAL service over Binder IPC</span><span>GM: camera pipelines over DMA-BUF</span></span>
+        </li>
+        <li class="boundary" aria-hidden="true">trust boundary</li>
+        <li class="layer trusted">
+          <span class="layer-name">Hypervisor (pKVM)</span>
+          <span class="layer-work"><span>Research: on-device training in a protected VM</span></span>
+        </li>
+        <li class="layer trusted">
+          <span class="layer-name">Secure world (TrustZone)</span>
+          <span class="layer-work"><span>Research: a privacy-budget ledger in about 600 lines of C</span></span>
+        </li>
+        <li class="layer">
+          <span class="layer-name">Accelerators and vehicle networks</span>
+          <span class="layer-work"><span>Qualcomm: NPU and DSP orchestration</span><span>Cruise: fault-tolerant, authenticated vehicle messaging</span></span>
+        </li>
+      </ol>
+      <figcaption>Layers I've worked in. My research moves trust out of the host OS and into the hypervisor and secure world, shown in green.</figcaption>
+    </figure>
+  </header>
+
+  <main>
+    <section aria-labelledby="research">
+      <div class="col">
+        <h2 id="research">Research</h2>
+        <p>I'm interested in privacy-preserving, verifiable machine learning on hardware people already own. Billions of phones sit idle every night holding exactly the data that could make AI more personal. I want models to learn from that data without it leaving the device, and without trusting the device's operating system or the server that combines the updates.</p>
+        <p>My current independent project is a research prototype for federated fine-tuning built on that idea. A TrustZone ledger keeps each device's key and privacy budget, training runs in a pKVM protected VM, and the server only ever sees noisy, securely aggregated updates, which it filters with a robust geometric-median step. In an end-to-end simulation with 1,500 devices, it rejected every bucket containing a compromised device and reached 73.6% accuracy, against 75.0% for plain FedAvg, at user-level (ε = 8, δ = 10<sup>−6</sup>) differential privacy. The next step is running it on physical phones.</p>
+        <p>The questions I want to answer next: how robust aggregation holds up against adaptive attacks once privacy noise is added; how to account for privacy when phones join on their owners' schedules rather than at random; and how much energy a mix of different devices spends to reach a given accuracy.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="experience">
+      <div class="col">
+        <h2 id="experience">Experience</h2>
+        <div class="entry">
+          <h3>General Motors <span>Embedded Software Engineer</span></h3>
+          <p>Driver-monitoring software that connects DMA-BUF camera pipelines to hardware-accelerated perception on automotive systems-on-chip.</p>
+        </div>
+        <div class="entry">
+          <h3>Qualcomm Innovation Center <span>Staff Software Engineer</span></h3>
+          <p>NPU orchestration from the Android kernel. Helped build a vendor-partition HAL service that routes FastRPC calls through the DSP kernel driver and exposes them to Android HAL clients over Binder IPC.</p>
+        </div>
+        <div class="entry">
+          <h3>Cruise</h3>
+          <p>Fault-tolerant, authenticated vehicle messaging and distributed vehicle software. Co-invented a vehicle control interface that reaches a car's control units independently of the autonomous driving stack. Cut garage climate-control energy across about 250 vehicles with a software change and no new hardware.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="publications">
+      <div class="col">
+        <h2 id="publications">Publications and patent</h2>
+        <ul class="plain">
+          <li><cite>Real Time Gender Recognition on FPGA</cite>, first author, 2015.</li>
+          <li><cite>Microcontroller Based 1.1 kW Zero Voltage Switched Battery Charger Module</cite>, first author, 2013.</li>
+          <li>U.S. patent application US20250088574A1, co-inventor: a vehicle control interface that works independently of the autonomous driving stack.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="education">
+      <div class="col">
+        <h2 id="education">Education</h2>
+        <ul class="plain">
+          <li>M.S. in Electrical Engineering, California State University, Long Beach</li>
+          <li>Bachelor's degree in Electronics Engineering, Birla Vishvakarma Mahavidyalaya, India</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="outside">
+      <div class="col">
+        <h2 id="outside">Outside work</h2>
+        <p>I build things for my three-year-old son; the current one is a flying Snoopy bot. I'd also like to make embedded systems easier to learn, with an open, project-based path from memory and processor architecture to schedulers, kernel drivers, hypervisors, and how accelerators reach memory through DMA and IOMMUs.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Last updated December 2026.</p>
+  </footer>
+
+</div>
+</body>
+</html>
